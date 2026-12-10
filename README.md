@@ -10,7 +10,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007BFF,100:00C6FF&height=220&section=header&text=Benjamin%20Santiago&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Clean%20Code%20Advocate&descAlignY=60&descSize=18" alt="header" />
 
 <a href="https://github.com/BENJAMINDTS">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=007BFF&center=true&vCenter=true&width=640&height=46&lines=%3E+Compilando+ideas+en+c%C3%B3digo+limpio...;%3E+2%C2%BA+a%C3%B1o+%40+FOC+Institute;%3E+Clean+Code+%2B+Documentaci%C3%B3n+%3D+%E2%9D%A4%EF%B8%8F;%3E+Open+to+opportunities+worldwide+%F0%9F%8C%8D" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=007BFF&center=true&vCenter=true&width=640&height=46&lines=%3E+Compilando+ideas+en+c%C3%B3digo+limpio...;%3E+Graduado+en+DAW+%C2%B7+cursando+DAM;%3E+Clean+Code+%2B+Documentaci%C3%B3n+%3D+%E2%9D%A4%EF%B8%8F;%3E+Open+to+opportunities+worldwide+%F0%9F%8C%8D" alt="Typing SVG">
 </a>
 
 <br/>
@@ -35,7 +35,7 @@
 <table>
   <tr>
     <td width="180">💼 &nbsp;<b>Role</b></td>
-    <td>Full Stack Developer <sub><i>(in progress)</i></sub></td>
+    <td>Full Stack Developer <sub><i>(DAW graduate · DAM student)</i></sub></td>
   </tr>
   <tr>
     <td>📍 &nbsp;<b>Location</b></td>
@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <td>🎓 &nbsp;<b>Education</b></td>
-    <td>2nd year @ FOC Institute</td>
+    <td>Técnico Superior en DAW <sub>(graduated)</sub> · 2nd year DAM @ FOC Institute</td>
   </tr>
   <tr>
     <td>🎯 &nbsp;<b>Current Focus</b></td>
@@ -81,8 +81,8 @@
     <td>Docker multi-stage builds &amp; CI/CD pipelines</td>
   </tr>
   <tr>
-    <td>🎯 &nbsp;<b>Goal 2026</b></td>
-    <td>Land my first international Full Stack role</td>
+    <td>🎯 &nbsp;<b>Goal</b></td>
+    <td>Land my first Full Stack role, ideally international</td>
   </tr>
   <tr>
     <td>🤝 &nbsp;<b>Open to</b></td>
@@ -121,6 +121,17 @@
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
 ![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>📱  Desktop & Mobile (DAM)</b></summary>
+<br/>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 </details>
 
@@ -214,16 +225,13 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BENJAMINDTS&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0D1117&title_color=007BFF&icon_color=007BFF" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=BENJAMINDTS&theme=tokyonight&hide_border=true&background=0D1117&ring=007BFF&fire=00C6FF&currStreakLabel=007BFF" />
+<img src="https://raw.githubusercontent.com/BENJAMINDTS/BENJAMINDTS/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
 
-<br/>
+<img height="180" src="https://raw.githubusercontent.com/BENJAMINDTS/BENJAMINDTS/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+<img height="180" src="https://raw.githubusercontent.com/BENJAMINDTS/BENJAMINDTS/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BENJAMINDTS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=007BFF&langs_count=10" />
-
-<br/><br/>
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BENJAMINDTS&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=007BFF&line=00C6FF&point=FFFFFF)
+<img height="180" src="https://raw.githubusercontent.com/BENJAMINDTS/BENJAMINDTS/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/BENJAMINDTS/BENJAMINDTS/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" />
 
 </div>
 
@@ -248,7 +256,7 @@
   </tr>
   <tr>
     <td>🎯 &nbsp;<b>Looking for</b></td>
-    <td>Internships · Junior Full Stack roles · International relocation</td>
+    <td>Junior Full Stack roles · Internships · International relocation</td>
   </tr>
   <tr>
     <td>🌍 &nbsp;<b>Based in</b></td>

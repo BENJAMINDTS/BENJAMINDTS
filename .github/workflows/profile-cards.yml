@@ -1,0 +1,34 @@
+# Autor: BenjaminDTS
+# Genera las tarjetas de estadísticas del perfil y las commitea en el propio repo.
+# Por qué: los widgets alojados en Vercel (github-readme-stats, activity-graph)
+# se saturan o caen; generarlas aquí no depende de servicios de terceros.
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    # Una vez al día a las 03:00 UTC (el cron de ejemplo "* */24 * * *" corre cada minuto).
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    # Solo al cambiar este archivo: evita bucles con el commit automático de las tarjetas.
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    permissions:
+      # Necesario para que la acción pueda hacer push de los SVG generados.
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
+          TIME_ZONE: "Europe/Madrid"
+          THEME: "github_dark"
+          AUTO_PUSH: true
